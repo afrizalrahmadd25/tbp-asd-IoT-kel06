@@ -268,9 +268,9 @@ Daftar Perintah:
                         min_idx = j
                 items[i], items[min_idx] = items[min_idx], items[i]
             print(f"[AUDIT] Perangkat urut latensi dari GATEWAY_0:")
-            for d, lat in items[:10]:
+            for d, lat in items:
                 print(f"  {d:20s} : {lat} ms")
-            print(f"  ... (total {len(items)} perangkat)")
+            print(f"  (total {len(items)} perangkat)")
             print(f"  Big-O: Dijkstra O(V²+E) + Selection Sort O(n²)")
 
         # ── LAPORAN_JARINGAN ─────────────────────────────────────
